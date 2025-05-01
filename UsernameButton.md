@@ -16,8 +16,8 @@ The UsernameButton is a formatted container with the AccountDropdownMenu and the
 Example usage:
 ```
 <script lang="ts">
-  let collapsed = false;
+  let isSidebarCollapsed = false;
 </script>
-<UsernameButton isSidebarCollapsed={collapsed}/>
+<UsernameButton isSidebarCollapsed={isSidebarCollapsed}/>
 ```
 Optional properties do not need to be included in the snippet if not needed.
