@@ -41,7 +41,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
 </table>
 
-For information on what values `types` accepts, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
+For information on what values `types` accepts, see the [MDN Docs input tag types section](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
 
 Example usage:
 
