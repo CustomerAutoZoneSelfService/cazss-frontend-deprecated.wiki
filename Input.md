@@ -71,8 +71,6 @@ Example usage:
 />
 ```
 
-<p>
-Optional properties do not need to be included in the snippet if not needed. You can work with just an `<Input bind:value={yourTextVariable}`.
-</p>
+Optional properties do not need to be included in the snippet if not needed.
 
 **Note:** if you want to access the text from the parent component, use `bind:value`.
