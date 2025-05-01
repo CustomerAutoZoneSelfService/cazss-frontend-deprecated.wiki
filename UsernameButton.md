@@ -1,7 +1,7 @@
 Currently only available in team-5-dev.
 
 ## Usage
-The UsernameButton is a formatted button containing the user icon, username and AccountDropdownMenu. It takes the following parameters:
+The UsernameButton is a formatted container with a user icon & username button and the AccountDropdownMenu. It takes the following parameters:
 <table>
   <tr>
     <th>Prop Name</th>
