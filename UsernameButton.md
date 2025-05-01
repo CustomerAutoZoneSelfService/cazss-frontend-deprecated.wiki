@@ -15,8 +15,6 @@ The UsernameButton is a formatted container with a user icon & username button a
 
 Example application:
 ```
-<UsernameButton bind:isSidebarCollapsed={collapsed} />
+<UsernameButton isSidebarCollapsed={collapsed} />
 ```
-Optional properties do not need to be included in the snippet if not needed. You can work with just an `
-
-**Note:** you need use bind:isSidebarCollapsed to your boolean to update it.
+Optional properties do not need to be included in the snippet if not needed.
