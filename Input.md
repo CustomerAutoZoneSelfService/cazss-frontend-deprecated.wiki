@@ -36,7 +36,7 @@ The Input component is a standardized input, which is a single-line text box (fo
 
 For information on what each of these does and what values it takes in, since they are all the same properties as those of a standard input tag, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
 
-Example application:
+Example usage:
 
 ```
 <script lang="ts">
