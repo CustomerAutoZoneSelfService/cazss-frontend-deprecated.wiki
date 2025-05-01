@@ -1,0 +1,74 @@
+The Input component is a standardized input, which is a single-line text box (for the multi-line text box, see the [TextArea]() component). That accepts several of the same parameters a normal input tag would accept. It currently accepts the following properties:
+<table>
+  <tr>
+    <th>Prop Name</th>
+    <th>Optional?</th>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>Yes ✅</td>
+  </tr>
+  <tr>
+    <td>value</td>
+    <td>No ❌</td>
+  </tr>
+  <tr>
+    <td>disabled</td>
+    <td>Yes ✅</td>
+  </tr>
+  <tr>
+    <td>placeholder</td>
+    <td>Yes ✅</td>
+  </tr>
+  <tr>
+    <td>handleInput</td>
+    <td>Yes ✅</td>
+  </tr>
+  <tr>
+    <td>handleChange</td>
+    <td>Yes ✅</td>
+  </tr>
+</table>
+
+`types` accepts all those that the standard html input tag does. This includes:
+* 'button'
+* 'checkbox'
+* 'color'
+* 'date'
+* 'datetime-local'
+* 'email'
+* 'file'
+* 'hidden'
+* 'image'
+* 'month'
+* 'number'
+* 'password'
+* 'radio'
+* 'range'
+* 'reset'
+* 'search'
+* 'submit'
+* 'tel'
+* 'text'
+* 'time'
+* 'url'
+* 'week'
+
+For information on each of these types, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types) or this project's `$lib/src/lib/types/InputStyles` `InputType`; but be aware that the component wasn't made with most types in mind.
+
+Example application:
+
+```
+<Input
+  type={yourType}|"yourDirectValue"
+  bind:value={yourTextVariable}
+  disabled={yourIsDisabledBool}
+  placeholder={yourPlaceholderText}
+  handleInput={yourOnInputFunction}
+  handleChange={yourHandleChangeFunction}
+/>
+```
+
+Optional properties do not need to be included in the snippet if not needed. You can work with just an `<Input bind:value={yourTextVariable}`.
+
+**Note:** if you want to access the text from the parent component, use `bind:value`.
