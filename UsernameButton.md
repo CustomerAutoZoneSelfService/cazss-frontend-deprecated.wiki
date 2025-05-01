@@ -13,7 +13,7 @@ The UsernameButton is a formatted container with a user icon & username button a
   </tr>
 </table>
 
-Example application:
+Example usage:
 ```
 <script lang="ts">
   let collapsed = false;
