@@ -1,7 +1,7 @@
 Welcome to the cazss-frontend wiki!
 
 ## Main Components Entries:
-* [UsernameButton]()
+* [[UsernameButton]]
 * [[Input]]
 * [Text Area]()
 
