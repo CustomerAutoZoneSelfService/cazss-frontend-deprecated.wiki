@@ -7,34 +7,41 @@ The Input component is a standardized input, which is a single-line text box (fo
   <tr>
     <th>Prop Name</th>
     <th>Optional?</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>type</td>
     <td>Yes ✅</td>
+    <td>Text/Checklist/Date...</td>
   </tr>
   <tr>
     <td>value</td>
     <td>No ❌</td>
+    <td>Text inside</td>
   </tr>
   <tr>
     <td>disabled</td>
     <td>Yes ✅</td>
+    <td>Whether you can write in it or not</td>
   </tr>
   <tr>
     <td>placeholder</td>
     <td>Yes ✅</td>
+    <td>Text before typing anything</td>
   </tr>
   <tr>
     <td>handleInput</td>
     <td>Yes ✅</td>
+    <td>Function to run every time the input is altered</td>
   </tr>
   <tr>
     <td>handleChange</td>
     <td>Yes ✅</td>
+    <td>Function to run after the input is altered and it loses focus</td>
   </tr>
 </table>
 
-For information on what each of these does and what values it takes in, since they are all the same properties as those of a standard input tag, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
+For information on what values `types` accepts, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
 
 Example usage:
 
