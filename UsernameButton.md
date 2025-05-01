@@ -15,6 +15,7 @@ The UsernameButton is a formatted container with a user icon & username button a
 
 Example application:
 ```
+let collapsed = false;
 <UsernameButton isSidebarCollapsed={collapsed}/>
 ```
 Optional properties do not need to be included in the snippet if not needed.
