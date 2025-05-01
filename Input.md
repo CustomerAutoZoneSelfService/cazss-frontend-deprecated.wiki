@@ -57,9 +57,7 @@ The Input component is a standardized input, which is a single-line text box (fo
 * 'url'
 * 'week'
 
-<p>
 For information on each of these types, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types) or this project's `$lib/src/lib/types/InputStyles` `InputType`; but be aware that the component wasn't made with most types in mind.
-<p>
 
 Example application:
 
