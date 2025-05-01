@@ -63,13 +63,28 @@ For information on each of these types, see the [MDN Docs input tag](https://dev
 Example application:
 
 ```
+<script lang="ts">
+  let type = "text";
+  let text = '';
+  let disabled = false;
+  let placeholder = 'My placeholder...';
+  
+  function handleInput() {
+    console.log("On input, print ${text}";
+  }
+
+  function handleChange() {
+    console.log("On input + unfocus, print ${text}");
+  }
+</script>
+
 <Input
-  type={yourType}|"yourDirectValue"
-  bind:value={yourTextVariable}
-  disabled={yourIsDisabledBool}
-  placeholder={yourPlaceholderText}
-  handleInput={yourOnInputFunction}
-  handleChange={yourHandleChangeFunction}
+  type={type}
+  bind:value={text}
+  disabled={disabled}
+  placeholder={placeholder}
+  handleInput={handleInput}
+  handleChange={handleChange}
 />
 ```
 
