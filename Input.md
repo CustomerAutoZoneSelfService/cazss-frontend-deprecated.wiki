@@ -1,5 +1,7 @@
-Visit the `team-5-dev` branch for the most recent version.
+<p>Visit the `team-5-dev` branch for the most recent version.</p>
+<p>
 The Input component is a standardized input, which is a single-line text box (for the multi-line text box, see the [TextArea]() component). That accepts several of the same parameters a normal input tag would accept. It currently accepts the following properties:
+</p>
 <table>
   <tr>
     <th>Prop Name</th>
@@ -55,7 +57,9 @@ The Input component is a standardized input, which is a single-line text box (fo
 * 'url'
 * 'week'
 
+<p>
 For information on each of these types, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types) or this project's `$lib/src/lib/types/InputStyles` `InputType`; but be aware that the component wasn't made with most types in mind.
+<p>
 
 Example application:
 
@@ -70,6 +74,8 @@ Example application:
 />
 ```
 
+<p>
 Optional properties do not need to be included in the snippet if not needed. You can work with just an `<Input bind:value={yourTextVariable}`.
+</p>
 
 **Note:** if you want to access the text from the parent component, use `bind:value`.
