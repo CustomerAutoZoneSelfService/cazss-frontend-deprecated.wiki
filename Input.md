@@ -34,31 +34,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
 </table>
 
-`types` accepts all those that the standard html input tag does. This includes:
-* 'button'
-* 'checkbox'
-* 'color'
-* 'date'
-* 'datetime-local'
-* 'email'
-* 'file'
-* 'hidden'
-* 'image'
-* 'month'
-* 'number'
-* 'password'
-* 'radio'
-* 'range'
-* 'reset'
-* 'search'
-* 'submit'
-* 'tel'
-* 'text'
-* 'time'
-* 'url'
-* 'week'
-
-For information on each of these types, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types) or this project's `$lib/src/lib/types/InputStyles` `InputType`; but be aware that the component wasn't made with most types in mind.
+For information on what each of these does and what values it takes in, since they are all the same properties as those of a standard input tag, see the [MDN Docs input tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
 
 Example application:
 
