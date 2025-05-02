@@ -20,19 +20,19 @@ The Input component is a standardized input, which is a single-line text box (fo
     <td>value</td>
     <td>No ❌</td>
     <td>Text inside</td>
-    <td>String (variable)</td>
+    <td>String value or variable</td>
   </tr>
   <tr>
     <td>disabled</td>
     <td>Yes ✅</td>
     <td>Whether you can write in it or not</td>
-    <td>Boolean (variable)</td>
+    <td>Boolean value or variable</td>
   </tr>
   <tr>
     <td>placeholder</td>
     <td>Yes ✅</td>
     <td>Displayed text before typing anything</td>
-    <td>Boolean</td>
+    <td>String value or variable</td>
   </tr>
   <tr>
     <td>handleInput</td>
