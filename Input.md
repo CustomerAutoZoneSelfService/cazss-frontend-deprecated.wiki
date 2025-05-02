@@ -12,7 +12,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   <tr>
     <td>type</td>
     <td>Yes ✅</td>
-    <td>Whether it's a text/Checklist/Date...</td>
+    <td>Whether it's a text/checkbox/date...</td>
   </tr>
   <tr>
     <td>value</td>
