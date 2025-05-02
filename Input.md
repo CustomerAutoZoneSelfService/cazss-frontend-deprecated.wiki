@@ -8,40 +8,45 @@ The Input component is a standardized input, which is a single-line text box (fo
     <th>Prop Name</th>
     <th>Optional?</th>
     <th>Description</th>
+    <th>Accepted Values</th>
   </tr>
   <tr>
     <td>type</td>
     <td>Yes ✅</td>
     <td>Whether it's a text/checkbox/date...</td>
+    <td>See the [MDN Docs input tag types section](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).</td>
   </tr>
   <tr>
     <td>value</td>
     <td>No ❌</td>
     <td>Text inside</td>
+    <td>String (variable)</td>
   </tr>
   <tr>
     <td>disabled</td>
     <td>Yes ✅</td>
     <td>Whether you can write in it or not</td>
+    <td>Boolean (variable)</td>
   </tr>
   <tr>
     <td>placeholder</td>
     <td>Yes ✅</td>
     <td>Displayed text before typing anything</td>
+    <td>Boolean</td>
   </tr>
   <tr>
     <td>handleInput</td>
     <td>Yes ✅</td>
     <td>Function to run every time the input is altered</td>
+    <td>Function</td>
   </tr>
   <tr>
     <td>handleChange</td>
     <td>Yes ✅</td>
     <td>Function to run after the input is altered and it loses focus</td>
+    <td>Function</td>
   </tr>
 </table>
-
-For information on what values `types` accepts, see the [MDN Docs input tag types section](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types).
 
 Example usage:
 
