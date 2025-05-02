@@ -24,25 +24,25 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
   <tr>
     <td>disabled</td>
-    <td> align="center"Yes ✅<p>Default: 'false'</p></td>
+    <td  align="center">Yes ✅<p>Default: 'false'</p></td>
     <td>Whether you can write in it or not</td>
     <td>Boolean value or variable</td>
   </tr>
   <tr>
     <td>placeholder</td>
-    <td> align="center"Yes ✅<p>Default: ''</p></td>
+    <td align="center">Yes ✅<p>Default: ''</p></td>
     <td>Displayed text before typing anything</td>
     <td>String value or variable</td>
   </tr>
   <tr>
     <td>handleInput</td>
-    <td> align="center"Yes ✅<p>Default: none</p></td>
+    <td align="center">Yes ✅<p>Default: none</p></td>
     <td>Function to run every time the input is altered</td>
     <td>Function</td>
   </tr>
   <tr>
     <td>handleChange</td>
-    <td> align="center"Yes ✅<p>Default: none</p></td>
+    <td align="center">Yes ✅<p>Default: none</p></td>
     <td>Function to run after the input is altered and it loses focus</td>
     <td>Function</td>
   </tr>
