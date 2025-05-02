@@ -12,7 +12,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
   <tr>
     <td>type</td>
-    <td>Yes ✅</td>
+    <td>Yes ✅<p>Default: 'text'</p></td>
     <td>Whether it's a text/checkbox/date...</td>
     <td>String value or variable from the list of <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types">MDN Docs input tag types</a></td>
   </tr>
@@ -24,13 +24,13 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
   <tr>
     <td>disabled</td>
-    <td>Yes ✅</td>
+    <td>Yes ✅<p>Default: 'false'</p></td>
     <td>Whether you can write in it or not</td>
     <td>Boolean value or variable</td>
   </tr>
   <tr>
     <td>placeholder</td>
-    <td>Yes ✅</td>
+    <td>Yes ✅<p>Default: ''</p></td>
     <td>Displayed text before typing anything</td>
     <td>String value or variable</td>
   </tr>
