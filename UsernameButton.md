@@ -1,4 +1,4 @@
-Currently only available in team-5-dev.
+Available in the dev branch (2025-05-02).
 
 ## Usage
 The UsernameButton is a formatted container with the AccountDropdownMenu and the username + icon button. It takes the following parameters:
