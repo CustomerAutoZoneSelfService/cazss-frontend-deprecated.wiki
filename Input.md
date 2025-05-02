@@ -47,10 +47,8 @@ Example usage:
 
 ```
 <script lang="ts">
-  let type = "text";
   let text = '';
   let disabled = false;
-  let placeholder = 'My placeholder...';
   
   function handleInput() {
     console.log("On input, print ${text}";
@@ -62,10 +60,10 @@ Example usage:
 </script>
 
 <Input
-  type={type}
+  type="text"
   bind:value={text}
   disabled={disabled}
-  placeholder={placeholder}
+  placeholder="Some placeholder"
   handleInput={handleInput}
   handleChange={handleChange}
 />
