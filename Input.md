@@ -48,7 +48,7 @@ Example usage:
 ```
 <script lang="ts">
   let text = '';
-  let disabled = false;
+  let isFieldDisabled = false;
   
   function handleInput() {
     console.log("On input, print ${text}";
@@ -62,7 +62,7 @@ Example usage:
 <Input
   type="text"
   bind:value={text}
-  disabled={disabled}
+  disabled={isFieldDisabled}
   placeholder="Some placeholder"
   handleInput={handleInput}
   handleChange={handleChange}
