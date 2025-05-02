@@ -18,7 +18,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
   <tr>
     <td>value</td>
-    <td>No ❌</td>
+    <td align="center">No ❌</td>
     <td>User written text</td>
     <td>String value or variable</td>
   </tr>
@@ -47,12 +47,6 @@ The Input component is a standardized input, which is a single-line text box (fo
     <td>Function</td>
   </tr>
 </table>
-
-<style>
-td {
-  text-align: center
-}
-</style>
 
 Example usage:
 
