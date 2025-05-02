@@ -24,7 +24,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
   <tr>
     <td>disabled</td>
-    <td  align="center">Yes ✅<p>Default: 'false'</p></td>
+    <td align="center">Yes ✅<p>Default: 'false'</p></td>
     <td>Whether you can write in it or not</td>
     <td>Boolean value or variable</td>
   </tr>
