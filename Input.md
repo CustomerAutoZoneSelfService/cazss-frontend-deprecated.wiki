@@ -48,9 +48,11 @@ The Input component is a standardized input, which is a single-line text box (fo
   </tr>
 </table>
 
+<style>
 td {
   text-align: center
 }
+</style>
 
 Example usage:
 
