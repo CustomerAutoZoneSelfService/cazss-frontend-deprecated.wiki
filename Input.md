@@ -14,7 +14,7 @@ The Input component is a standardized input, which is a single-line text box (fo
     <td>type</td>
     <td>Yes ✅</td>
     <td>Whether it's a text/checkbox/date...</td>
-    <td>See the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types">MDN Docs input tag types section.</a></td>
+    <td>String value or variable. See the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input#input_types">MDN Docs input tag types section.</a></td>
   </tr>
   <tr>
     <td>value</td>
