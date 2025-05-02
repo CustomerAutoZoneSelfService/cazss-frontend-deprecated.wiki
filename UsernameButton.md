@@ -9,7 +9,7 @@ The UsernameButton is a formatted container with the AccountDropdownMenu and the
   </tr>
   <tr>
     <td>isSidebarCollapsed</td>
-    <td>Yes ✅</td>
+    <td align="center">Yes ✅<p>Default: false</p></td>
   </tr>
 </table>
 
