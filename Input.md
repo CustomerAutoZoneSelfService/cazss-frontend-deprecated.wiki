@@ -19,7 +19,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   <tr>
     <td>value</td>
     <td>No ❌</td>
-    <td>Text inside</td>
+    <td>User written text</td>
     <td>String value or variable</td>
   </tr>
   <tr>
