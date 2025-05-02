@@ -1,4 +1,4 @@
-<p>Visit the `team-5-dev` branch for the most recent version.</p>
+<p>Available in the dev branch (2025-05-02).</p>
 
 # Usage
 The Input component is a standardized input, which is a single-line text box (for the multi-line text box, see the [TextArea]() component). It accepts several of the same parameters a normal input tag would accept. It currently accepts the following:
