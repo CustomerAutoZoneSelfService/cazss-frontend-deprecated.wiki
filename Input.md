@@ -27,7 +27,7 @@ The Input component is a standardized input, which is a single-line text box (fo
   <tr>
     <td>placeholder</td>
     <td>Yes ✅</td>
-    <td>Text before typing anything</td>
+    <td>Displayed text before typing anything</td>
   </tr>
   <tr>
     <td>handleInput</td>
