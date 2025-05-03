@@ -26,7 +26,11 @@ The Input component is a standardized input, which is a single-line text box (fo
     <td>boxSize</td>
     <td align="center">Yes ✅<p>Default: 'sm'</p></td>
     <td>Size of the input</td>
-    <td>'sm' (stands for the 'w-80' class), 'md' (stands for 'w-lg' class), 'full' (stands for the 'w-full' class)</td>
+    <td><ul>
+      <li>'sm' (stands for the 'w-80' class)</li>
+      <li>'md' (stands for 'w-lg' class)</li>
+      <li>'full' (stands for the 'w-full' class)</li>
+  </ul></td>
   </tr>
   <tr>
     <td>disabled</td>
