@@ -1,4 +1,4 @@
-<p><s>Available in the dev branch (2025-05-02).</s></p>
+<p><s>Available in the dev branch (2025-05-02).</s> Was held back due to possible incompatibilities. It's only available in team-5-dev.</p>
 
 # Usage
 The Input component is a standardized input, which is a single-line text box (for the multi-line text box, see the [TextArea]() component). It accepts several of the same parameters a normal input tag would accept. It currently accepts the following:
