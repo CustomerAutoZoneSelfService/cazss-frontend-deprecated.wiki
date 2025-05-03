@@ -1,0 +1,1 @@
+Text Area is a formatted textarea (multiple-line input (for the single-line input, see [[Input]])) component.
