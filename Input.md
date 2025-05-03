@@ -1,4 +1,4 @@
-<p>Available in the dev branch (2025-05-02).</p>
+<p><s>Available in the dev branch (2025-05-02).</s></p>
 
 # Usage
 The Input component is a standardized input, which is a single-line text box (for the multi-line text box, see the [TextArea]() component). It accepts several of the same parameters a normal input tag would accept. It currently accepts the following:
@@ -21,6 +21,12 @@ The Input component is a standardized input, which is a single-line text box (fo
     <td align="center">No ❌</td>
     <td>User written text</td>
     <td>String value or variable</td>
+  </tr>
+  <tr>
+    <td>boxSize</td>
+    <td align="center">Yes ✅<p>Default: 'sm'</p></td>
+    <td>Size of the input</td>
+    <td>'sm' (stands for the 'w-80' class), 'md' (stands for 'w-lg' class), 'full' (stands for the 'w-full' class)</td>
   </tr>
   <tr>
     <td>disabled</td>
