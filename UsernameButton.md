@@ -16,6 +16,7 @@ The UsernameButton is a formatted container with the AccountDropdownMenu and the
 Example usage:
 ```
 <script lang="ts">
+  import UsernameButton from '$lib/components/UsernameButton.svelte';
   let isSidebarCollapsed = false;
 </script>
 <UsernameButton isSidebarCollapsed={isSidebarCollapsed}/>
